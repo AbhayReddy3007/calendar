@@ -1,0 +1,11 @@
+requests
+openpyxl
+beautifulsoup4
+pdfplumber
+pymupdf
+easyocr
+numpy
+pillow
+
+# Optional backup OCR engine; also needs the Tesseract program installed separately
+# pytesseract
